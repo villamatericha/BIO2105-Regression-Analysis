@@ -48,6 +48,3 @@ No external datasets are required.
 ## Author
 Ericha Lyne A. Villamater
 Course: BIO2105 – Section 4
-Student Name: [Your Name]
-
-Course: BIO2105 – Biostatistics
